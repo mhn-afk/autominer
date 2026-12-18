@@ -57,7 +57,7 @@ public class TaskManager {
 
         if (mc.player.getHealth() <= config.lowHealthHearts * 2.0f) {
             status = "Paused (Low HP)";
-            mc.player.displayClientMessage(Component.literal("§c[AutoMiner] Paused due to low health!"), false);
+            
             running = false;
             return;
         }
@@ -84,7 +84,7 @@ public class TaskManager {
         if (diamondCount >= config.targetDiamonds) {
             status = "Goal Reached!";
             running = false;
-            mc.player.displayClientMessage(Component.literal("§a[AutoMiner] Reached " + diamondCount + " diamonds!"), false);
+           
             return;
         }
 
