@@ -6,7 +6,7 @@ import net.minecraft.client.gui.GuiGraphics;
 
 public class HudOverlay {
     public static void register() {
-        HudRenderCallback.EVENT.register((GuiGraphics g, var tickDelta) -> {
+        HudRenderCallback.EVENT.register((var g, var tickDelta) -> {
             if (!AutoMinerMod.CONFIG.showHud) return;
             Minecraft mc = Minecraft.getInstance();
             if (mc.player == null || mc.options.hideGui) return;
