@@ -122,12 +122,6 @@ public class AutoMinerScreen extends Screen {
     }
 
 
-@Override
-public void render(net.minecraft.client.gui.GuiGraphicsExtractor g, int mouseX, int mouseY, float delta) {
-    super.render(g, mouseX, mouseY, delta);
-}
-
-
     private String onOff(boolean v) {
         return v ? "§aON" : "§cOFF";
     }
