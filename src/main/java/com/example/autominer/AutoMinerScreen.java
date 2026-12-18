@@ -121,18 +121,7 @@ public class AutoMinerScreen extends Screen {
         }).bounds(centerX - 80, this.height - 34, 160, 22).build());
     }
 
-    @Override
-    public void render(GuiGraphics g, int mouseX, int mouseY, float delta) {
-        this.renderBackground(g, mouseX, mouseY, delta);
-        super.render(g, mouseX, mouseY, delta);
-
-        TaskManager tm = AutoMinerMod.TASKS;
-        g.drawCenteredString(this.font, this.title, this.width / 2, 10, 0xFFFFFF);
-
-        String statusLine = String.format("Status: %s | Best Tool: %s | Diamonds: %d/%d | Nearby: %d",
-                tm.status, tm.bestPickaxe, tm.diamondCount, AutoMinerMod.CONFIG.targetDiamonds, tm.nearbyPlayers);
-        g.drawCenteredString(this.font, statusLine, this.width / 2, this.height - 50, 0xDDDDDD);
-    }
+    
 
     private String onOff(boolean v) {
         return v ? "§aON" : "§cOFF";
