@@ -31,7 +31,9 @@ public class AutoMinerMod implements ClientModInitializer {
 
         ClientTickEvents.END_CLIENT_TICK.register(mc -> {
             while (openGuiKey.consumeClick()) {
-                // Screen opening method in 26.3 needs verification from the compiled Minecraft jar
+                if (mc.gui != null) {
+                    mc.gui.setScreen(new AutoMinerScreen());
+                }
             }
             while (toggleKey.consumeClick()) {
                 TASKS.toggle(CONFIG);
